@@ -141,4 +141,4 @@ public class NotePlugin : PluginBase
 
 ## 许可证
 
-[Apache License 2.0](LICENSE)
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
